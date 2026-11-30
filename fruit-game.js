@@ -58,9 +58,9 @@ if (board && controls && status && resetButton && finale) {
     column.push(0);
 
     while (column.length > 1 && column.at(-1) === column.at(-2)) {
+      const mergedRank = column.pop();
       column.pop();
-      column.pop();
-      const nextRank = (column.at(-1) ?? -1) + 1;
+      const nextRank = mergedRank + 1;
       column.push(nextRank);
       if (nextRank === fruits.length - 1) {
         finished = true;
