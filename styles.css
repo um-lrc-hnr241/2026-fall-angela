@@ -508,3 +508,101 @@ video {
     animation: none;
   }
 }
+
+.merge-game {
+  max-width: 48rem;
+}
+
+.game-next {
+  font-weight: 600;
+}
+
+.game-board,
+.game-controls {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(3.5rem, 1fr));
+  gap: 0.5rem;
+  max-width: 30rem;
+}
+
+.game-board {
+  align-items: end;
+  min-height: 13rem;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem 0.5rem 0 0;
+  background: #15172a;
+}
+
+.game-column {
+  display: flex;
+  min-height: 11rem;
+  flex-direction: column-reverse;
+  justify-content: flex-start;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid #777695;
+  border-radius: 0.35rem;
+  background: #202238;
+  text-align: center;
+}
+
+.game-fruit {
+  display: grid;
+  min-height: 2rem;
+  place-items: center;
+  border-radius: 0.25rem;
+  background: #343650;
+  font-size: 1.4rem;
+}
+
+.game-controls {
+  margin-top: 0.5rem;
+}
+
+.game-controls button,
+.game-reset {
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  border: 1px solid var(--accent);
+  border-radius: 0.35rem;
+  color: #081326;
+  background: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.game-controls button:focus-visible,
+.game-reset:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.game-controls button:disabled {
+  border-color: var(--border);
+  color: var(--muted);
+  background: #343650;
+  cursor: not-allowed;
+}
+
+.game-status {
+  min-height: 1.6em;
+}
+
+.krish-finale {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+.krish-name {
+  margin: 0;
+  color: var(--accent);
+  font-size: clamp(3rem, 15vw, 8rem);
+  font-weight: 700;
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
