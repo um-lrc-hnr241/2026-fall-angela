@@ -33,6 +33,20 @@
     <p class="eyebrow">What we’re making</p>
     <h1>Builds</h1>
     <p>Step into our park of ideas: builds inspired by <em>Westworld</em>, consciousness, and the mysteries beyond the frontier.</p>
+    <section class="content-card merge-game" aria-labelledby="merge-game-title">
+      <h2 id="merge-game-title">Rigidity: the fruit merge</h2>
+      <p>Fruit can only fall into one of four fixed columns. Drop matching fruit into the same column to merge it into something bigger. Can you make Krish?</p>
+      <p class="game-next">Next fruit: <span aria-hidden="true">🍒</span> Cherry</p>
+      <div class="game-board" id="game-board" role="group" aria-label="Fruit columns"></div>
+      <div class="game-controls" id="game-controls" aria-label="Drop a cherry"></div>
+      <p class="game-status" id="game-status" role="status" aria-live="polite">Choose a column to drop your first cherry.</p>
+      <button class="game-reset" id="game-reset" type="button">Start over</button>
+      <div class="krish-finale" id="krish-finale" hidden>
+        <p>You made it through the rigid grid!</p>
+        <p class="krish-name">KRISH</p>
+      </div>
+    </section>
+    <script src="fruit-game.js" defer></script>
     <article class="content-card">
       <h2>Consciousness: pain and matter</h2>
       <p>What does it mean to feel? This visual explores pain as something projected onto matter, connecting the inner experience of consciousness to the physical world—a question worthy of any host or human.</p>
