@@ -685,6 +685,12 @@ video {
   scroll-margin-top: 1rem;
 }
 
+.content-card h3 {
+  margin-top: 1.75rem;
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
 .essay .lede {
   font-size: 1.25rem;
 }
