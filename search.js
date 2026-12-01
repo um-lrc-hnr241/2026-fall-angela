@@ -8,7 +8,7 @@ const pages = [
   { title: "Clinton", url: "team/brenner.html", text: "Clinton member Team Angela consciousness space project team profile" },
   { title: "Pazona", url: "team/pazona.html", text: "Pazona member Team Angela consciousness space project team profile" },
   { title: "Xie", url: "team/xie.html", text: "Xie member Team Angela consciousness space project team profile" },
-  { title: "Builds: consciousness, pain, matter, and Build 2", url: "builds.html", text: "builds visual pain matter artwork consciousness Westworld rigidity space Krish Build 2 second dream" }
+  { title: "Builds: consciousness, pain, matter, and Build 2", url: "builds.html", text: "builds visual pain matter artwork consciousness Westworld rigidity space Krish Build 2 second dream horse lasso frontier trail" }
 ];
 
 const form = document.querySelector("#site-search");
