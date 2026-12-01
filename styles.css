@@ -231,15 +231,34 @@ h2 {
   left: 0;
   font-size: 2rem;
   line-height: 1;
-  transform: translateX(-110%);
+  transform: translateX(-110%) scaleX(-1);
+}
+
+.frontier-train::after {
+  position: absolute;
+  right: -1.2rem;
+  bottom: 0.15rem;
+  content: "💨";
+  font-size: 1.2rem;
+  opacity: 0;
 }
 
 .frontier-train.is-moving {
   animation: train-cross 3.5s ease-in-out both;
 }
 
+.frontier-train.is-moving::after {
+  animation: train-smoke 0.65s ease-out infinite;
+}
+
 @keyframes train-cross {
-  to { transform: translateX(calc(100% + 34rem)); }
+  to { transform: translateX(calc(100% + 34rem)) scaleX(-1); }
+}
+
+@keyframes train-smoke {
+  0% { opacity: 0; transform: translateX(0) scale(0.65); }
+  35% { opacity: 0.85; }
+  100% { opacity: 0; transform: translateX(1.3rem) scale(1.15); }
 }
 
 .train-status {
@@ -387,65 +406,8 @@ h2 {
 }
 
 .music-toggle,
-.quote-form button {
-  padding: 0.65rem 0.9rem;
-  border: 1px solid var(--accent);
-  border-radius: 0.35rem;
-  color: #081326;
-  background: var(--accent);
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
 
 .music-toggle:focus-visible,
-.quote-form button:focus-visible,
-.quote-form textarea:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 3px;
-}
-
-.quote-form label {
-  display: block;
-  margin: 0.75rem 0 0.35rem;
-  font-weight: 600;
-}
-
-.quote-form textarea {
-  display: block;
-  width: 100%;
-  min-height: 6rem;
-  padding: 0.7rem;
-  border: 1px solid #8293aa;
-  border-radius: 0.35rem;
-  color: #152238;
-  background: #fff;
-  font: inherit;
-}
-
-.quote-form .profile-note {
-  margin: 0.35rem 0 0.75rem;
-}
-
-.quote-form .clear-quote {
-  margin-left: 0.5rem;
-  color: var(--text);
-  background: transparent;
-}
-
-.quote-status {
-  min-height: 1.6em;
-}
-
-.saved-quote {
-  margin: 1rem 0;
-  padding: 0.75rem 1rem;
-  border-left: 3px solid var(--accent);
-  color: var(--text);
-  background: rgb(0 0 0 / 15%);
-  overflow-wrap: anywhere;
-}
-
 [hidden] {
   display: none !important;
 }
@@ -613,103 +575,6 @@ video {
   }
 }
 
-.merge-game {
-  max-width: 48rem;
-}
-
-.game-next {
-  font-weight: 600;
-}
-
-.game-board,
-.game-controls {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(3.5rem, 1fr));
-  gap: 0.5rem;
-  max-width: 30rem;
-}
-
-.game-board {
-  align-items: end;
-  min-height: 13rem;
-  padding: 0.5rem;
-  border: 1px solid var(--border);
-  border-radius: 0.5rem 0.5rem 0 0;
-  background: #15172a;
-}
-
-.game-column {
-  display: flex;
-  min-height: 11rem;
-  flex-direction: column-reverse;
-  justify-content: flex-start;
-  gap: 0.25rem;
-  padding: 0.25rem;
-  border: 1px solid #777695;
-  border-radius: 0.35rem;
-  background: #202238;
-  text-align: center;
-}
-
-.game-fruit {
-  display: grid;
-  min-height: 2rem;
-  place-items: center;
-  border-radius: 0.25rem;
-  background: #343650;
-  font-size: 1.4rem;
-}
-
-.game-controls {
-  margin-top: 0.5rem;
-}
-
-.game-controls button,
-.game-reset {
-  min-height: 2.75rem;
-  padding: 0.5rem;
-  border: 1px solid var(--accent);
-  border-radius: 0.35rem;
-  color: #081326;
-  background: var(--accent);
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.game-controls button:focus-visible,
-.game-reset:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 3px;
-}
-
-.game-controls button:disabled {
-  border-color: var(--border);
-  color: var(--muted);
-  background: #343650;
-  cursor: not-allowed;
-}
-
-.game-status {
-  min-height: 1.6em;
-}
-
-.krish-finale {
-  margin-top: 1.5rem;
-  padding: 1rem;
-  border: 1px solid var(--accent);
-  border-radius: 0.5rem;
-  text-align: center;
-}
-
-.krish-name {
-  margin: 0;
-  color: var(--accent);
-  font-size: clamp(3rem, 15vw, 8rem);
-  font-weight: 700;
-  line-height: 1;
-  overflow-wrap: anywhere;
-}
 
 /* ---------- Additions: build pages, games, polish ---------- */
 .feature-card,
