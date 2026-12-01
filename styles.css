@@ -261,6 +261,10 @@ h2 {
   margin: 3rem 0;
 }
 
+.intro figure img {
+  border: 2px solid var(--accent);
+}
+
 .feature-grid,
 .profile-grid {
   display: grid;
