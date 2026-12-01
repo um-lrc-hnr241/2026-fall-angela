@@ -5,7 +5,7 @@ const trainStatus = document.querySelector("#train-status");
 if (trainButton && train && trainStatus) {
   trainButton.addEventListener("click", () => {
     trainButton.disabled = true;
-    trainStatus.textContent = "The train is rolling across the frontier.";
+    trainStatus.textContent = "Choo choo! The train is rolling forward across the frontier.";
     train.classList.remove("is-moving");
     void train.offsetWidth;
     train.classList.add("is-moving");
