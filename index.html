@@ -37,8 +37,13 @@
     <section class="hero" aria-labelledby="hero-title">
       <p class="eyebrow">A student team portfolio</p>
       <h1 id="hero-title">Consciousness, pain, and Westworld.</h1>
-      <p>Welcome to Team Angela: a team exploring how <em>Westworld</em> and Elaine Scarry’s <em>The Body in Pain: The Making and Unmaking of the World</em> illuminate pain, identity, and consciousness.</p>
+      <p>Welcome to Team Angela, where the frontier of <em>Westworld</em> meets Elaine Scarry’s <em>The Body in Pain: The Making and Unmaking of the World</em>. We explore pain, identity, and consciousness out on the open range.</p>
       <a class="button-link" href="builds.html">Explore our builds <span aria-hidden="true">→</span></a>
+      <div class="train-scene">
+        <button class="train-trigger" id="train-trigger" type="button" aria-controls="frontier-train">Send the train through</button>
+        <div class="train-track" aria-hidden="true"><span class="frontier-train" id="frontier-train">🚂</span></div>
+        <p class="train-status" id="train-status" role="status" aria-live="polite">The tracks are quiet.</p>
+      </div>
       <div class="music-player">
         <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">Play ambient space music</button>
         <p>Optional, gentle orbital tones. Music starts only when you choose to play it.</p>
@@ -77,6 +82,7 @@
   <footer class="site-footer">
     <p>Team Angela · A student team portfolio exploring consciousness and space.</p>
   </footer>
+  <script src="train.js" defer></script>
   <script src="music.js" defer></script>
 </body>
 </html>
