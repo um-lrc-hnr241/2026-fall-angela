@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Games — Team Angela</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="site-title"><a href="index.html">Team Angela <span aria-hidden="true">✦</span></a></p>
+    <nav aria-label="Main"><ul>
+      <li><a href="index.html">Home</a></li>
+      <li class="team-menu"><a href="teams.html">Teams</a><ul aria-label="Team profiles">
+        <li><a href="team/coile.html">Coile</a></li>
+        <li><a href="team/gregg.html">Gregg</a></li>
+        <li><a href="team/patel.html">Patel</a></li>
+        <li><a href="team/brenner.html">Brenner</a></li>
+        <li><a href="team/pazona.html">Pazona</a></li>
+        <li><a href="team/xie.html">Xie</a></li>
+      </ul></li>
+      <li class="build-menu"><a href="builds.html">Builds</a><ul aria-label="Build pages">
+        <li><a href="build-2.html">Build 2</a></li>
+        <li><a href="conclusion.html">Build 6 Summary &amp; Conclusion</a></li>
+      </ul></li>
+      <li><a href="games.html" aria-current="page">Games</a></li>
+      <li><a href="search.html">Search</a></li>
+    </ul></nav>
+  </header>
+  <main id="main">
+    <p class="eyebrow">The saloon</p>
+    <h1>Games</h1>
+    <p>Take a break from the readings. Each game plays with an idea from our builds.</p>
+
+    <section class="content-card game-card" aria-labelledby="reverie-title">
+      <p class="eyebrow">Memory · Build 2</p>
+      <h2 id="reverie-title">Reveries</h2>
+      <p>Ford’s reveries let hosts replay small gestures from memory. Flip two cards at a time and find every matching pair. Fewer flips means a sharper memory.</p>
+      <div class="memory-grid" id="memory-grid" role="group" aria-label="Reverie cards"></div>
+      <p class="game-status" id="memory-status" role="status" aria-live="polite">Flip any card to begin.</p>
+      <button class="game-reset" id="memory-reset" type="button">Shuffle and restart</button>
+    </section>
+
+    <section class="content-card game-card" aria-labelledby="quiz-title">
+      <p class="eyebrow">Quiz · Build 6</p>
+      <h2 id="quiz-title">Who said it?</h2>
+      <p>Each idea below comes from a thinker we read this term. Pick who it belongs to.</p>
+      <p class="quiz-progress" id="quiz-progress"></p>
+      <blockquote class="quiz-prompt" id="quiz-prompt"></blockquote>
+      <div class="quiz-options" id="quiz-options" role="group" aria-label="Answer choices"></div>
+      <p class="game-status" id="quiz-status" role="status" aria-live="polite"></p>
+      <button class="game-reset" id="quiz-next" type="button" hidden>Next idea →</button>
+    </section>
+
+    <section class="content-card game-card" aria-labelledby="wish-title">
+      <p class="eyebrow">Reflex · Build 2</p>
+      <h2 id="wish-title">Wish it gone</h2>
+      <p>A host only “wakes up” when she wishes her pain gone and acts on it. Press <strong>Wake up</strong> while the marker is inside the gold zone. Each success narrows the zone and speeds up the loop.</p>
+      <div class="wish-track" aria-hidden="true">
+        <div class="wish-zone" id="wish-zone"></div>
+        <div class="wish-marker" id="wish-marker"></div>
+      </div>
+      <div class="wish-controls">
+        <button class="game-reset" id="wish-start" type="button">Start the loop</button>
+        <button class="game-reset" id="wish-act" type="button" disabled>Wake up</button>
+      </div>
+      <p class="game-status" id="wish-status" role="status" aria-live="polite">Loops survived: 0 · Best: 0</p>
+    </section>
+  </main>
+  <footer class="site-footer"><p>Team Angela · A student team portfolio exploring consciousness and space.</p></footer>
+  <script src="games.js" defer></script>
+</body>
+</html>
