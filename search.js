@@ -62,7 +62,7 @@ const pages = [
   {
     "title": "Games: the saloon",
     "url": "games.html",
-    "text": "games reveries memory match who said it quiz wish it gone fruit merge Krish"
+    "text": "games reveries memory match who said it quiz wish it gone"
   }
 ];
 

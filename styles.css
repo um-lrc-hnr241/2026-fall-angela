@@ -842,6 +842,28 @@ body.west::before {
   margin: 0.6rem 0 0;
 }
 
+.trail-marker summary span {
+  display: inline-block;
+}
+
+.trail-marker[open] summary span {
+  animation: trail-marker-spin 1.2s ease-in-out;
+}
+
+.trail-marker[open] summary::after {
+  display: inline-block;
+  content: "✨";
+  animation: trail-marker-sparkle 1.2s ease-in-out;
+}
+
+@keyframes trail-marker-spin {
+  50% { transform: rotate(18deg) scale(1.2); }
+}
+
+@keyframes trail-marker-sparkle {
+  50% { transform: translateY(-0.3rem) scale(1.2); }
+}
+
 /* ---------- Team: wanted posters ---------- */
 
 .posters {
