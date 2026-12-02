@@ -429,6 +429,36 @@ h2 {
   cursor: pointer;
 }
 
+.trail-marker summary span {
+  display: inline-block;
+}
+
+.trail-marker[open] summary span {
+  animation: trail-marker-spin 1.2s ease-in-out;
+}
+
+.trail-marker[open] summary::after {
+  display: inline-block;
+  margin-left: 0.4rem;
+  content: "✨";
+  animation: trail-marker-sparkle 1.2s ease-in-out;
+}
+
+@keyframes trail-marker-spin {
+  50% { transform: rotate(18deg) scale(1.2); }
+}
+
+@keyframes trail-marker-sparkle {
+  50% { transform: translateY(-0.3rem) scale(1.2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trail-marker[open] summary span,
+  .trail-marker[open] summary::after {
+    animation: none;
+  }
+}
+
 .trail-marker summary:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 4px;
