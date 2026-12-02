@@ -3,49 +3,68 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search Team Angela’s portfolio.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <title>Search — Team Angela</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Lexend:wght@400;500;600;700&family=Rye&display=swap" rel="stylesheet">
+  <title>Search · Team Angela</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="search.js" defer></script>
 </head>
-<body>
+<body class="west">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
-    <p class="site-title"><a href="index.html">Team Angela <span aria-hidden="true">✦</span></a></p>
-    <nav aria-label="Main"><ul>
-      <li><a href="index.html">Home</a></li>
-      <li class="team-menu"><a href="teams.html">Teams</a><ul aria-label="Team profiles">
-        <li><a href="team/coile.html">Coile</a></li>
-        <li><a href="team/gregg.html">Gregg</a></li>
-        <li><a href="team/patel.html">Patel</a></li>
-        <li><a href="team/brenner.html">Brenner</a></li>
-        <li><a href="team/pazona.html">Pazona</a></li>
-        <li><a href="team/xie.html">Xie</a></li>
-      </ul></li>
-      <li class="build-menu"><a href="builds.html">Builds</a><ul aria-label="Build pages">
-        <li><a href="build-2.html">Build 2</a></li>
-        <li><a href="conclusion.html">Build 6 Summary &amp; Conclusion</a></li>
-      </ul></li>
-      <li><a href="games.html">Games</a></li>
-      <li><a href="search.html" aria-current="page">Search</a></li>
-    </ul></nav>
+    <div class="site-header-inner">
+      <p class="site-title"><a href="index.html">Team Angela <span class="star" aria-hidden="true">✦</span></a></p>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-menu"><a href="builds.html">Builds</a>
+          <ul class="submenu">
+            <li><a href="builds.html">The line: all six stops</a></li>
+            <li><a href="build-2.html">Build 2 file</a></li>
+            <li><a href="conclusion.html">Build 6 summary &amp; conclusion</a></li>
+          </ul>
+        </li>
+        <li class="has-menu"><a href="teams.html">Team</a>
+          <ul class="submenu">
+            <li><a href="teams.html">All hosts</a></li>
+            <li><a href="team/coile.html">Katherine Coile</a></li>
+            <li><a href="team/gregg.html">Owen Gregg</a></li>
+            <li><a href="team/patel.html">Krish Patel</a></li>
+            <li><a href="team/brenner.html">Clinton Brenner</a></li>
+            <li><a href="team/pazona.html">Grady Pazona</a></li>
+            <li><a href="team/xie.html">Carl Xie</a></li>
+          </ul>
+        </li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="sources.html">Sources</a></li>
+        <li><a href="search.html" aria-current="page">Search</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
   <main id="main">
-    <p class="eyebrow">Find your way</p>
-    <h1>Search the site</h1>
-    <p>Search team profiles, our origin story, and project builds.</p>
-    <form class="search-form" id="site-search">
+    <div class="page-head">
+      <p class="eyebrow">Telegraph office</p>
+      <h1>Search the site</h1>
+      <p>Look up a build, a host, a quality of consciousness or a philosopher.</p>
+    </div>
+    <form class="search-box" id="site-search" role="search">
       <label for="search-query">Search words or names</label>
       <div class="search-controls">
         <input id="search-query" name="q" type="search" autocomplete="off">
-        <button type="submit">Search</button>
+        <button class="btn btn-primary" type="submit">Search</button>
       </div>
     </form>
-    <p id="search-status" role="status" aria-live="polite">Enter a word or name to search Team Angela’s portfolio.</p>
+    <p id="search-status" role="status" aria-live="polite" class="line-status">Enter a word or name to search Team Angela’s portfolio.</p>
     <ul class="search-results" id="search-results" aria-label="Search results"></ul>
   </main>
-  <footer class="site-footer"><p>Team Angela · A student team portfolio exploring consciousness and space.</p></footer>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p>Team Angela · HONORS 241 · A student portfolio on consciousness and <em>Westworld</em>.</p>
+      <p><a href="#main">Back to top ↑</a></p>
+    </div>
+  </footer>
+  <script src="search.js" defer></script>
 </body>
 </html>

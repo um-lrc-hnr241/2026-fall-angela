@@ -1,15 +1,69 @@
 const pages = [
-  { title: "Team Angela: Consciousness, pain, and Westworld", url: "index.html", text: "Team Angela student team portfolio consciousness Westworld Elaine Scarry The Body in Pain The Making and Unmaking of the World Interior Structure of the Artifact pain language imagination artifacts origin story crew builds" },
-  { title: "Build 2: When does a host stop being an object?", url: "build-2.html", text: "Build 2 essay host object Scarry projection reveries Ford Arnold Dolores pain Man in Black pruned tree wish perceived-pain-wished-gone chair Delos ladder of diminishing inanimateness wake up" },
-  { title: "Games", url: "games.html", text: "games mini games play reveries memory match quiz who said it wish it gone reflex fun" },  { title: "Meet the team", url: "teams.html", text: "team crew Coile Gregg Patel Brenner Pazona Xie member profiles" },
-  { title: "Build 6: 100-word summary & conclusion", url: "conclusion.html", text: "Build 6 100 word summary consciousness experience interactions Scarry Montaigne Hegel Gell kolam pain artifacts chair rack phenomenality free will imagination memory reconsolidation Plato Dennett Westworld" },
-  { title: "Katherine", url: "team/coile.html", text: "Katherine member Team Angela consciousness space project team profile" },
-  { title: "Owen", url: "team/gregg.html", text: "Owen member Team Angela consciousness space project team profile" },
-  { title: "Patel", url: "team/patel.html", text: "Patel member Team Angela consciousness space project team profile" },
-  { title: "Clinton", url: "team/brenner.html", text: "Clinton member Team Angela consciousness space project team profile" },
-  { title: "Pazona", url: "team/pazona.html", text: "Pazona member Team Angela consciousness space project team profile" },
-  { title: "Xie", url: "team/xie.html", text: "Xie member Team Angela consciousness space project team profile" },
-  { title: "Builds: consciousness, pain, matter, and Build 2", url: "builds.html", text: "builds visual pain matter artwork consciousness Westworld rigidity space Krish Build 2 second dream horse lasso frontier trail" }
+  {
+    "title": "Home: Consciousness, pain, and Westworld",
+    "url": "index.html",
+    "text": "home frontier Elaine Scarry The Body in Pain pain language making projection reciprocation chair coat telescope Westworld hosts origin Krish rigidity soundtrack"
+  },
+  {
+    "title": "Builds: the line (six stops)",
+    "url": "builds.html",
+    "text": "builds train line stops journey Sweetwater Mariposa Escalante Pariah Maze Mesa Build 1 Build 2 Build 3 Build 4 Build 5 Build 6 can piano analysis quick draw maze Maeve"
+  },
+  {
+    "title": "Build 2: When does a host stop being an object?",
+    "url": "build-2.html",
+    "text": "Build 2 essay host object Scarry projection reveries Ford Arnold Dolores pain Man in Black pruned tree wish perceived-pain-wished-gone chair ladder of diminishing inanimateness"
+  },
+  {
+    "title": "Build 6: Summary & conclusion",
+    "url": "conclusion.html",
+    "text": "Build 6 100 word summary conclusion deliberation phenomenality narration reconsolidation free will Scarry Gell Hegel Montaigne Plato Dennett kolam coat chair rack"
+  },
+  {
+    "title": "Team: Wanted, six hosts",
+    "url": "teams.html",
+    "text": "team crew members hosts wanted posters Katherine Coile Narration Owen Gregg Reconsolidation Krish Patel Reflexivity Clinton Brenner Deliberation Grady Pazona Phenomenality Carl Xie Phenomenality"
+  },
+  {
+    "title": "Katherine Coile: host profile (Narration)",
+    "url": "team/coile.html",
+    "text": "Katherine Coile Coile Narration Reciprocity across time Scarry Montaigne Wittgenstein Reciprocity Narration through reciprocity Narration (team conclusion)"
+  },
+  {
+    "title": "Owen Gregg: host profile (Reconsolidation)",
+    "url": "team/gregg.html",
+    "text": "Owen Gregg Gregg Reconsolidation Materialized memory Scarry Gell Westworld The view from outside Reconsolidation and materialization Reconsolidation (team conclusion)"
+  },
+  {
+    "title": "Krish Patel: host profile (Reflexivity)",
+    "url": "team/patel.html",
+    "text": "Krish Patel Patel Reflexivity Self-constraint and free will Elias Jaynes Plato Dennett The rigidity question Taming the human animal Free will (team conclusion)"
+  },
+  {
+    "title": "Clinton Brenner: host profile (Deliberation)",
+    "url": "team/brenner.html",
+    "text": "Clinton Brenner Brenner Deliberation Counterfactual making Scarry Gell Where does consciousness end? The coatmaker deliberates Objection: habit, not thought? Scarry meets Gell Deliberation (team conclusion)"
+  },
+  {
+    "title": "Grady Pazona: host profile (Phenomenality)",
+    "url": "team/pazona.html",
+    "text": "Grady Pazona Pazona Phenomenality Projection and objects outside the body Scarry Gell Projecting aliveness The pruned tree (team essay) Making feeling visible More than pain Scarry meets Gell Where does a feeling live?"
+  },
+  {
+    "title": "Carl Xie: host profile (Phenomenality)",
+    "url": "team/xie.html",
+    "text": "Carl Xie Xie Phenomenality The wish: pain’s felt quality Scarry Hegel Does “wished-gone” add anything? The wish is part of the feeling Chair and rack (team conclusion)"
+  },
+  {
+    "title": "Sources: the archive",
+    "url": "sources.html",
+    "text": "sources references bibliography citations readings archive Augustine. Confessions. c. 397–400 CE. Book X, on memory. Bhagavad Gita. c. 2nd century BCE. Dennett, Daniel C. Consciousness Explained. Little, Brown, 1991. Descartes, René. Meditations on First Philosophy. 1641. Djawadi, Ramin. “Main Title Theme.” Westworld: Season 1 (Music from the HBO Series), WaterTower Music, 2016. Elias, Norbert. The Civilizing Process. 1939. Elias, Norbert. The Court Society. Written 1933, published 1969. Fanon, Frantz. Black Skin, White Masks. 1952. Gell, Alfred. Art and Agency: An Anthropological Theory. Clarendon Press, 1998. Hegel, G. W. F. Phenomenology of Spirit. 1807. Jaynes, Julian. The Origin of Consciousness in the Breakdown of the Bicameral Mind. Houghton Mifflin, 1976. Lucretius. On the Nature of Things (De rerum natura). 1st century BCE. Milton, John. Paradise Lost. 1667. Montaigne, Michel de. Essays. 1580. Plato. Republic. c. 375 BCE. The Allegory of the Cave and the Divided Line. Plutarch. “On the Sign of Socrates.” Moralia. c. 100 CE. Scarry, Elaine. The Body in Pain: The Making and Unmaking of the World. Oxford University Press, 1985. Nolan, Jonathan, and Lisa Joy, creators. Westworld, season 1. HBO, 2016. Wittgenstein, Ludwig. Philosophical Investigations. 1953."
+  },
+  {
+    "title": "Games: the saloon",
+    "url": "games.html",
+    "text": "games reveries memory match who said it quiz wish it gone fruit merge Krish"
+  }
 ];
 
 const form = document.querySelector("#site-search");
@@ -17,28 +71,42 @@ const input = document.querySelector("#search-query");
 const status = document.querySelector("#search-status");
 const results = document.querySelector("#search-results");
 
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const query = input.value.trim().toLocaleLowerCase();
+const run = () => {
+  const terms = input.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   results.replaceChildren();
 
-  if (!query) {
-    status.textContent = "Enter a word or name to search Angela’s portfolio.";
+  if (!terms.length) {
+    status.textContent = "Enter a word or name to search Team Angela’s portfolio.";
     input.focus();
     return;
   }
 
-  const matches = pages.filter((page) => `${page.title} ${page.text}`.toLocaleLowerCase().includes(query));
+  const matches = pages.filter((page) => {
+    const hay = `${page.title} ${page.text}`.toLocaleLowerCase();
+    return terms.every((t) => hay.includes(t));
+  });
   status.textContent = matches.length
     ? `${matches.length} ${matches.length === 1 ? "page" : "pages"} found.`
     : "No pages found. Try another word or name.";
 
   for (const page of matches) {
     const item = document.createElement("li");
+    item.className = "plank";
     const link = document.createElement("a");
     link.href = page.url;
     link.textContent = page.title;
     item.append(link);
     results.append(item);
   }
+};
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  run();
 });
+
+const initial = new URLSearchParams(window.location.search).get("q");
+if (initial) {
+  input.value = initial;
+  run();
+}

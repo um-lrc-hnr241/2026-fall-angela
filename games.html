@@ -3,51 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mini games from Team Angela.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <title>Games — Team Angela</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Lexend:wght@400;500;600;700&family=Rye&display=swap" rel="stylesheet">
+  <title>Games · The saloon · Team Angela</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="west">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
-    <p class="site-title"><a href="index.html">Team Angela <span aria-hidden="true">✦</span></a></p>
-    <nav aria-label="Main"><ul>
-      <li><a href="index.html">Home</a></li>
-      <li class="team-menu"><a href="teams.html">Teams</a><ul aria-label="Team profiles">
-        <li><a href="team/coile.html">Coile</a></li>
-        <li><a href="team/gregg.html">Gregg</a></li>
-        <li><a href="team/patel.html">Patel</a></li>
-        <li><a href="team/brenner.html">Brenner</a></li>
-        <li><a href="team/pazona.html">Pazona</a></li>
-        <li><a href="team/xie.html">Xie</a></li>
-      </ul></li>
-      <li class="build-menu"><a href="builds.html">Builds</a><ul aria-label="Build pages">
-        <li><a href="build-2.html">Build 2</a></li>
-        <li><a href="conclusion.html">Build 6 Summary &amp; Conclusion</a></li>
-      </ul></li>
-      <li><a href="games.html" aria-current="page">Games</a></li>
-      <li><a href="search.html">Search</a></li>
-    </ul></nav>
+    <div class="site-header-inner">
+      <p class="site-title"><a href="index.html">Team Angela <span class="star" aria-hidden="true">✦</span></a></p>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-menu"><a href="builds.html">Builds</a>
+          <ul class="submenu">
+            <li><a href="builds.html">The line: all six stops</a></li>
+            <li><a href="build-2.html">Build 2 file</a></li>
+            <li><a href="conclusion.html">Build 6 summary &amp; conclusion</a></li>
+          </ul>
+        </li>
+        <li class="has-menu"><a href="teams.html">Team</a>
+          <ul class="submenu">
+            <li><a href="teams.html">All hosts</a></li>
+            <li><a href="team/coile.html">Katherine Coile</a></li>
+            <li><a href="team/gregg.html">Owen Gregg</a></li>
+            <li><a href="team/patel.html">Krish Patel</a></li>
+            <li><a href="team/brenner.html">Clinton Brenner</a></li>
+            <li><a href="team/pazona.html">Grady Pazona</a></li>
+            <li><a href="team/xie.html">Carl Xie</a></li>
+          </ul>
+        </li>
+        <li><a href="games.html" aria-current="page">Games</a></li>
+        <li><a href="sources.html">Sources</a></li>
+        <li><a href="search.html">Search</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
   <main id="main">
-    <p class="eyebrow">The saloon</p>
-    <h1>Games</h1>
-    <p>Take a break from the readings. Each game plays with an idea from our builds.</p>
-
-    <section class="content-card game-card" aria-labelledby="reverie-title">
-      <p class="eyebrow">Memory · Build 2</p>
-      <h2 id="reverie-title">Reveries</h2>
+    <div class="page-head">
+      <p class="eyebrow">The saloon</p>
+      <h1>Games</h1>
+      <p>Pull up a chair. Every game plays with an idea from our builds.</p>
+    </div>
+    <div class="stack">
+    <section class="card plank game-card" aria-labelledby="reverie-title">
+      <div class="section-head"><p class="eyebrow">Memory · Build 2</p><h2 id="reverie-title">Reveries</h2></div>
       <p>Ford’s reveries let hosts replay small gestures from memory. Flip two cards at a time and find every matching pair. Fewer flips means a sharper memory.</p>
       <div class="memory-grid" id="memory-grid" role="group" aria-label="Reverie cards"></div>
       <p class="game-status" id="memory-status" role="status" aria-live="polite">Flip any card to begin.</p>
       <button class="game-reset" id="memory-reset" type="button">Shuffle and restart</button>
     </section>
-
-    <section class="content-card game-card" aria-labelledby="quiz-title">
-      <p class="eyebrow">Quiz · Build 6</p>
-      <h2 id="quiz-title">Who said it?</h2>
+    <section class="card plank game-card" aria-labelledby="quiz-title">
+      <div class="section-head"><p class="eyebrow">Quiz · Build 6</p><h2 id="quiz-title">Who said it?</h2></div>
       <p>Each idea below comes from a thinker we read this term. Pick who it belongs to.</p>
       <p class="quiz-progress" id="quiz-progress"></p>
       <blockquote class="quiz-prompt" id="quiz-prompt"></blockquote>
@@ -55,10 +66,8 @@
       <p class="game-status" id="quiz-status" role="status" aria-live="polite"></p>
       <button class="game-reset" id="quiz-next" type="button" hidden>Next idea →</button>
     </section>
-
-    <section class="content-card game-card" aria-labelledby="wish-title">
-      <p class="eyebrow">Reflex · Build 2</p>
-      <h2 id="wish-title">Wish it gone</h2>
+    <section class="card plank game-card" aria-labelledby="wish-title">
+      <div class="section-head"><p class="eyebrow">Reflex · Build 2</p><h2 id="wish-title">Wish it gone</h2></div>
       <p>A host only “wakes up” when she wishes her pain gone and acts on it. Press <strong>Wake up</strong> while the marker is inside the gold zone. Each success narrows the zone and speeds up the loop.</p>
       <div class="wish-track" aria-hidden="true">
         <div class="wish-zone" id="wish-zone"></div>
@@ -70,8 +79,30 @@
       </div>
       <p class="game-status" id="wish-status" role="status" aria-live="polite">Loops survived: 0 · Best: 0</p>
     </section>
+    <section class="card plank game-card merge-game" aria-labelledby="merge-game-title">
+      <div class="section-head"><p class="eyebrow">Puzzle · Rigidity</p><h2 id="merge-game-title">The fruit merge</h2></div>
+      <p>Fruit can only fall into one of four fixed columns. Drop matching fruit into the same column to merge it into something bigger. Can you make Krish?</p>
+      <p class="game-next">Next fruit: <span aria-hidden="true">🍒</span> Cherry</p>
+      <div>
+        <div class="game-board" id="game-board" role="group" aria-label="Fruit columns"></div>
+        <div class="game-controls" id="game-controls" aria-label="Drop a cherry" style="margin-top:0.5rem"></div>
+      </div>
+      <p class="game-status" id="game-status" role="status" aria-live="polite">Choose a column to drop your first cherry.</p>
+      <button class="game-reset" id="game-reset" type="button">Start over</button>
+      <div class="krish-finale" id="krish-finale" hidden>
+        <p>You made it through the rigid grid!</p>
+        <p class="krish-name">KRISH</p>
+      </div>
+    </section>
+    </div>
   </main>
-  <footer class="site-footer"><p>Team Angela · A student team portfolio exploring consciousness and space.</p></footer>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p>Team Angela · HONORS 241 · A student portfolio on consciousness and <em>Westworld</em>.</p>
+      <p><a href="#main">Back to top ↑</a></p>
+    </div>
+  </footer>
   <script src="games.js" defer></script>
+  <script src="fruit-game.js" defer></script>
 </body>
 </html>

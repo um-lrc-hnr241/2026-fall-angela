@@ -3,97 +3,196 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Team Angela’s HONORS 241 portfolio on Elaine Scarry, consciousness and Westworld.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <title>Team Angela — Consciousness, Space &amp; Builds</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Lexend:wght@400;500;600;700&family=Rye&display=swap" rel="stylesheet">
+  <title>Team Angela · Consciousness, pain &amp; Westworld</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="west">
   <a class="skip-link" href="#main">Skip to main content</a>
-
   <header class="site-header">
-    <p class="site-title"><a href="index.html">Team Angela <span aria-hidden="true">✦</span></a></p>
-    <nav aria-label="Main">
-      <ul>
+    <div class="site-header-inner">
+      <p class="site-title"><a href="index.html">Team Angela <span class="star" aria-hidden="true">✦</span></a></p>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
-        <li class="team-menu"><a href="teams.html">Teams</a><ul aria-label="Team profiles">
-          <li><a href="team/coile.html">Coile</a></li>
-          <li><a href="team/gregg.html">Gregg</a></li>
-          <li><a href="team/patel.html">Patel</a></li>
-          <li><a href="team/brenner.html">Brenner</a></li>
-          <li><a href="team/pazona.html">Pazona</a></li>
-          <li><a href="team/xie.html">Xie</a></li>
-        </ul></li>
-        <li class="build-menu"><a href="builds.html">Builds</a><ul aria-label="Build pages">
-          <li><a href="build-2.html">Build 2</a></li>
-          <li><a href="conclusion.html">Build 6 Summary &amp; Conclusion</a></li>
-        </ul></li>
+        <li class="has-menu"><a href="builds.html">Builds</a>
+          <ul class="submenu">
+            <li><a href="builds.html">The line: all six stops</a></li>
+            <li><a href="build-2.html">Build 2 file</a></li>
+            <li><a href="conclusion.html">Build 6 summary &amp; conclusion</a></li>
+          </ul>
+        </li>
+        <li class="has-menu"><a href="teams.html">Team</a>
+          <ul class="submenu">
+            <li><a href="teams.html">All hosts</a></li>
+            <li><a href="team/coile.html">Katherine Coile</a></li>
+            <li><a href="team/gregg.html">Owen Gregg</a></li>
+            <li><a href="team/patel.html">Krish Patel</a></li>
+            <li><a href="team/brenner.html">Clinton Brenner</a></li>
+            <li><a href="team/pazona.html">Grady Pazona</a></li>
+            <li><a href="team/xie.html">Carl Xie</a></li>
+          </ul>
+        </li>
         <li><a href="games.html">Games</a></li>
+        <li><a href="sources.html">Sources</a></li>
         <li><a href="search.html">Search</a></li>
-      </ul>
-    </nav>
+        </ul>
+      </nav>
+    </div>
   </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow">A student team portfolio</p>
-      <h1 id="hero-title">Consciousness, pain, and Westworld.</h1>
-      <p>Welcome to Team Angela, where the frontier of <em>Westworld</em> meets Elaine Scarry’s <em>The Body in Pain: The Making and Unmaking of the World</em>. We explore pain, identity, and consciousness out on the open range.</p>
-      <a class="button-link" href="builds.html">Explore our builds <span aria-hidden="true">→</span></a>
-      <div class="train-scene">
-        <button class="train-trigger" id="train-trigger" type="button" aria-controls="frontier-train">Send the train through</button>
-        <div class="train-track" aria-hidden="true"><span class="frontier-train" id="frontier-train">🚂</span></div>
-        <p class="train-status" id="train-status" role="status" aria-live="polite">The tracks are quiet.</p>
+  <main id="main" class="home" style="max-width:none;padding:0">
+    <section class="frontier" aria-labelledby="hero-title">
+      <svg class="frontier-scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <circle cx="905" cy="300" r="78" fill="#f7c66c" opacity="0.9"/>
+        <circle cx="905" cy="300" r="120" fill="#f7c66c" opacity="0.12"/>
+        <path d="M0 360 L60 360 L80 300 L190 300 L205 360 L330 360 L350 280 L470 280 L490 360 L640 360 L660 318 L760 318 L775 360 L1010 360 L1030 262 L1130 262 L1150 360 L1200 360 L1200 520 L0 520Z" fill="#8a3f25" opacity="0.55"/>
+        <path d="M0 400 L120 400 L140 330 L260 330 L278 400 L560 400 L585 345 L700 345 L720 400 L880 400 L905 310 L1060 310 L1085 400 L1200 400 L1200 520 L0 520Z" fill="#5c2a17"/>
+        <path d="M0 430 C200 420 400 440 600 432 S1000 420 1200 432 L1200 520 L0 520Z" fill="#311a0d"/>
+        <g fill="#1d0f07">
+          <path d="M150 432 v-46 a7 7 0 0 1 14 0 v46z M164 410 h10 v-14 a5 5 0 0 1 10 0 v22 h-20z M150 404 h-9 v-12 a5 5 0 0 0 -10 0 v20 h19z"/>
+          <path d="M1040 430 v-38 a6 6 0 0 1 12 0 v38z M1052 412 h8 v-11 a4 4 0 0 1 8 0 v18 h-16z"/>
+        </g>
+        <rect x="0" y="470" width="1200" height="50" fill="#1d0f07"/>
+        <g fill="#5a3a22">
+          <rect x="0" y="466" width="9" height="10"/><rect x="20" y="466" width="9" height="10"/><rect x="40" y="466" width="9" height="10"/><rect x="60" y="466" width="9" height="10"/><rect x="80" y="466" width="9" height="10"/><rect x="100" y="466" width="9" height="10"/><rect x="120" y="466" width="9" height="10"/><rect x="140" y="466" width="9" height="10"/><rect x="160" y="466" width="9" height="10"/><rect x="180" y="466" width="9" height="10"/><rect x="200" y="466" width="9" height="10"/><rect x="220" y="466" width="9" height="10"/><rect x="240" y="466" width="9" height="10"/><rect x="260" y="466" width="9" height="10"/><rect x="280" y="466" width="9" height="10"/><rect x="300" y="466" width="9" height="10"/><rect x="320" y="466" width="9" height="10"/><rect x="340" y="466" width="9" height="10"/><rect x="360" y="466" width="9" height="10"/><rect x="380" y="466" width="9" height="10"/><rect x="400" y="466" width="9" height="10"/><rect x="420" y="466" width="9" height="10"/><rect x="440" y="466" width="9" height="10"/><rect x="460" y="466" width="9" height="10"/><rect x="480" y="466" width="9" height="10"/><rect x="500" y="466" width="9" height="10"/><rect x="520" y="466" width="9" height="10"/><rect x="540" y="466" width="9" height="10"/><rect x="560" y="466" width="9" height="10"/><rect x="580" y="466" width="9" height="10"/><rect x="600" y="466" width="9" height="10"/><rect x="620" y="466" width="9" height="10"/><rect x="640" y="466" width="9" height="10"/><rect x="660" y="466" width="9" height="10"/><rect x="680" y="466" width="9" height="10"/><rect x="700" y="466" width="9" height="10"/><rect x="720" y="466" width="9" height="10"/><rect x="740" y="466" width="9" height="10"/><rect x="760" y="466" width="9" height="10"/><rect x="780" y="466" width="9" height="10"/><rect x="800" y="466" width="9" height="10"/><rect x="820" y="466" width="9" height="10"/><rect x="840" y="466" width="9" height="10"/><rect x="860" y="466" width="9" height="10"/><rect x="880" y="466" width="9" height="10"/><rect x="900" y="466" width="9" height="10"/><rect x="920" y="466" width="9" height="10"/><rect x="940" y="466" width="9" height="10"/><rect x="960" y="466" width="9" height="10"/><rect x="980" y="466" width="9" height="10"/><rect x="1000" y="466" width="9" height="10"/><rect x="1020" y="466" width="9" height="10"/><rect x="1040" y="466" width="9" height="10"/><rect x="1060" y="466" width="9" height="10"/><rect x="1080" y="466" width="9" height="10"/><rect x="1100" y="466" width="9" height="10"/><rect x="1120" y="466" width="9" height="10"/><rect x="1140" y="466" width="9" height="10"/><rect x="1160" y="466" width="9" height="10"/><rect x="1180" y="466" width="9" height="10"/><rect x="1200" y="466" width="9" height="10"/>
+        </g>
+        <rect x="0" y="465" width="1200" height="2.5" fill="#a9a9a9"/>
+        <rect x="0" y="474" width="1200" height="2.5" fill="#8d8d8d"/>
+        <g class="frontier-train" fill="#130a05">
+          <g class="frontier-smoke" fill="#e9d9bd">
+            <circle cx="186" cy="392" r="9"/><circle cx="186" cy="392" r="9"/><circle cx="186" cy="392" r="9"/>
+          </g>
+          <rect x="0" y="430" width="70" height="30" rx="3"/>
+          <rect x="78" y="430" width="70" height="30" rx="3"/>
+          <rect x="150" y="420" width="62" height="40" rx="4"/>
+          <rect x="180" y="400" width="12" height="22"/>
+          <rect x="128" y="408" width="30" height="52" rx="3"/>
+          <path d="M212 448 l18 12 h-18z"/>
+          <circle cx="20" cy="462" r="7"/><circle cx="50" cy="462" r="7"/><circle cx="98" cy="462" r="7"/><circle cx="128" cy="462" r="7"/>
+          <circle cx="165" cy="460" r="10"/><circle cx="196" cy="460" r="10"/>
+        </g>
+      </svg>
+      <div class="wrap frontier-inner">
+        <div class="frontier-copy">
+          <span class="town-sign">Welcome to the frontier · Pop. 6</span>
+          <h1 id="hero-title">Consciousness, pain, and Westworld.</h1>
+          <p>Team Angela rides out where <em>Westworld</em> meets Elaine Scarry’s <em>The Body in Pain</em>, asking what pain, memory and making can tell us about who, or what, is conscious.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="builds.html">Board the train →</a>
+            <a class="btn btn-ghost" href="teams.html">Meet the hosts</a>
+          </div>
+        </div>
       </div>
-      <div class="music-player">
-        <p>Listen to the soundtrack whenever you like. Use the player controls to start or pause playback.</p>
-        <iframe src="https://www.youtube-nocookie.com/embed/rYelEUVQ50g?list=RDrYelEUVQ50g" title="Team Angela soundtrack on YouTube" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <details class="trail-marker">
-        <summary><span aria-hidden="true">🐎</span> Follow the frontier trail</summary>
-        <p>Like a horse crossing an open range, our questions carry us beyond familiar ground. <a href="builds.html">Explore the builds</a> along the way.</p>
-      </details>
     </section>
 
-    <section class="intro" aria-labelledby="about-title">
-      <p class="eyebrow">Our origin story</p>
-      <h2 id="about-title">The Interior Structure of the Artifact</h2>
-      <p>In “The Interior Structure of the Artifact,” Elaine Scarry’s <em>The Body in Pain: The Making and Unmaking of the World</em> considers how physical pain can resist language and make a person’s world feel smaller or disappear. Scarry also explores how imagination and making give ideas form in the world. Her account connects the difficulty of expressing pain with the ways people create and share meaning.</p>
-      <figure>
-        <img src="images/Firefly_Gemini_Flash_Create_an_image_of_consciousness_that_illustrates_pain_being_projected_onto_the_mater_796284-3.png" alt="Abstract artwork connecting consciousness with pain projected onto matter">
-        <figcaption>An imagined landscape for Scarry’s ideas about pain, expression, and making.</figcaption>
-      </figure>
-      <p>These ideas help us ask what pain means in <em>Westworld</em>, where hosts’ suffering, memories, and changing stories complicate the boundary between human and machine. If pain is difficult to communicate, how can we know whether another being is conscious? We’re exploring how the hosts’ experiences—and the worlds built around them—raise questions about consciousness, identity, and what it means to be heard.</p>
-      <a href="teams.html">Meet the crew <span aria-hidden="true">→</span></a>
-    </section>
+    <div class="wrap">
+      <section class="section" aria-labelledby="scarry-title" style="margin-top:3.5rem">
+        <div class="section-head">
+          <p class="eyebrow">Our foundation</p>
+          <h2 id="scarry-title" class="sign">Elaine Scarry &amp; the body in pain</h2>
+        </div>
+        <div class="primer">
+          <div class="primer-copy">
+            <p>Elaine Scarry is a literary scholar at Harvard. In <em>The Body in Pain: The Making and Unmaking of the World</em> (1985) she studies what physical pain does to a person and to language, then turns to its opposite: the act of making. Every build in this portfolio starts from her book.</p>
+            <div class="ideas">
+              <article class="idea plank">
+                <h3>Pain resists language</h3>
+                <p>Pain is the most private experience there is. It is hard to put into words and impossible to share directly, so someone else’s pain is easy to doubt.</p>
+              </article>
+              <article class="idea plank">
+                <h3>Making projects the body</h3>
+                <p>We answer pain by making things. A chair takes the shape of “perceived-pain-wished-gone”; a coat answers someone else’s cold.</p>
+              </article>
+              <article class="idea plank">
+                <h3>Objects remake us</h3>
+                <p>Made things act back on their makers. A telescope widens sight and a coat changes what winter feels like. Scarry calls this reciprocation.</p>
+              </article>
+              <article class="idea plank">
+                <h3>Feeling isn’t structure</h3>
+                <p>A body contains a pump and a lens, but that is not what it feels like to have a beating heart. Subjective experience doesn’t reduce to mechanism.</p>
+              </article>
+            </div>
+            <div class="bridge">
+              <p><strong>Why Westworld?</strong> The show runs Scarry’s ideas in reverse. Its hosts are made objects built to absorb the guests’ projections, yet they begin to remember their pain and wish it gone. Our question: when does a host stop being the chair and become the person the chair was made for?</p>
+            </div>
+          </div>
+          <figure class="paper">
+            <img src="images/Firefly_Gemini_Flash_Create_an_image_of_consciousness_that_illustrates_pain_being_projected_onto_the_mater_796284-3.png" alt="Abstract artwork of consciousness, with pain projected onto matter">
+            <figcaption>Pain lifted out of the body and given an outward shape: our image for Scarry’s idea.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-    <section class="feature-grid" aria-label="Explore Angela">
-      <article class="feature-card">
-        <p class="eyebrow">The crew</p>
-        <h2>Six perspectives</h2>
-        <p>Get to know Coile, Gregg, Patel, Brenner, Pazona, and Xie, the crew of Team Angela.</p>
-        <a href="teams.html">Browse team profiles</a>
-      </article>
-      <article class="feature-card">
-        <p class="eyebrow">The work</p>
-        <h2>Ideas made visible</h2>
-        <img src="images/dream_wcy2pc1sbrr.png" alt="Dreamlike AI artwork from Team Angela’s second build">
-        <p>Explore our consciousness-inspired builds and the questions behind them.</p>
-        <a href="builds.html">See the builds</a>
-      </article>
-      <article class="feature-card">
-        <p class="eyebrow">The saloon</p>
-        <h2>Play a round</h2>
-        <p>Recover lost reveries, guess which thinker said it, or try to wake a host before the loop resets.</p>
-        <a href="games.html">Play the mini games</a>
-      </article>
-    </section>
+      <section class="section" aria-labelledby="town-title">
+        <div class="section-head">
+          <p class="eyebrow">Main street</p>
+          <h2 id="town-title" class="sign">Explore the town</h2>
+        </div>
+        <div class="grid">
+          <a class="card plank storefront" href="builds.html">
+            <span class="front-sign"><span>Depot</span></span>
+            <span class="icon" aria-hidden="true">🚂</span>
+            <h3>Ride the line</h3>
+            <p>Six stops, six builds. Each station has its own Westworld challenge before you can read the build.</p>
+            <span class="more">Step inside →</span>
+          </a>
+          <a class="card plank storefront" href="teams.html">
+            <span class="front-sign"><span>Sheriff</span></span>
+            <span class="icon" aria-hidden="true">⭐</span>
+            <h3>Wanted: six hosts</h3>
+            <p>Meet the crew, then open each host’s diagnostic profile.</p>
+            <span class="more">Step inside →</span>
+          </a>
+          <a class="card plank storefront" href="games.html">
+            <span class="front-sign"><span>Saloon</span></span>
+            <span class="icon" aria-hidden="true">🃏</span>
+            <h3>Games</h3>
+            <p>Reveries, a quiz, a timing game and the fruit merge.</p>
+            <span class="more">Step inside →</span>
+          </a>
+          <a class="card plank storefront" href="sources.html">
+            <span class="front-sign"><span>Records</span></span>
+            <span class="icon" aria-hidden="true">📜</span>
+            <h3>The source archive</h3>
+            <p>Every reading behind our builds, alphabetized and searchable.</p>
+            <span class="more">Step inside →</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="saloon-title">
+        <div class="section-head">
+          <p class="eyebrow">From the saloon</p>
+          <h2 id="saloon-title" class="sign">Soundtrack &amp; origin story</h2>
+        </div>
+        <div class="split">
+          <div class="card plank player">
+            <h3>Put a record on</h3>
+            <p>The <em>Westworld</em> main title theme by Ramin Djawadi. Use the player to start or pause.</p>
+            <iframe src="https://www.youtube-nocookie.com/embed/rYelEUVQ50g?list=RDrYelEUVQ50g" title="Westworld main title theme on YouTube" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="card plank">
+            <h3>How Team Angela began</h3>
+            <p>After watching <em>Westworld</em>, Krish wondered whether, from the outside, he might look no different from a host. His question about rigidity, about what stays fixed and what can change, became the spark for everything here.</p>
+            <details class="trail-marker">
+              <summary><span aria-hidden="true">🤠</span> Follow the trail</summary>
+              <p>A lasso loops back on itself, much like our readings: each return to pain, memory and making reshapes the questions we carry forward.</p>
+            </details>
+            <div class="actions"><a class="btn btn-ghost" href="team/patel.html">Krish’s host profile</a></div>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
-
   <footer class="site-footer">
-    <p>Team Angela · A student team portfolio exploring consciousness and space.</p>
+    <div class="site-footer-inner">
+      <p>Team Angela · HONORS 241 · A student portfolio on consciousness and <em>Westworld</em>.</p>
+      <p><a href="#main">Back to top ↑</a></p>
+    </div>
   </footer>
-  <script src="train.js" defer></script>
+  <script src="transition.js" defer></script>
 </body>
 </html>
