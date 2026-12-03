@@ -2161,6 +2161,135 @@ body.lab::after {
   }
 }
 
+/* ---------- Lab: Build 7 channels ---------- */
+
+.host-builds {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.host-build {
+  border-left: 3px solid var(--accent, var(--lab-cyan));
+  scroll-margin-top: 1rem;
+}
+
+.host-build-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.host-build-head .code {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--accent, var(--lab-cyan));
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+}
+
+.essay .host-build-head h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.45rem;
+}
+
+.host-build-head h2 a {
+  color: var(--lab-text);
+  text-decoration-color: var(--accent, var(--lab-cyan));
+  text-underline-offset: 0.2em;
+}
+
+.build-state {
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+  color: var(--lab-muted);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.is-pending .build-state .status-dot {
+  background: var(--lab-muted);
+  box-shadow: none;
+}
+
+.pending-note {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border: 1px dashed var(--lab-line);
+  color: var(--lab-muted) !important;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.build-title {
+  margin: 1.25rem 0 0.75rem;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.build-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: toc;
+}
+
+.build-toc li {
+  counter-increment: toc;
+}
+
+.build-toc a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0 0.6rem;
+  border: 1px solid var(--lab-line);
+  color: var(--lab-text);
+  font-size: 0.82rem;
+  text-decoration: none;
+}
+
+.build-toc a::before {
+  margin-right: 0.45rem;
+  color: var(--accent, var(--lab-cyan));
+  font-family: var(--font-mono);
+  content: counter(toc, decimal-leading-zero);
+}
+
+.build-toc a:hover {
+  border-color: var(--accent, var(--lab-cyan));
+}
+
+.build-sub {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin: 2rem 0 0.8rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--lab-line);
+  font-size: 1.1rem;
+  scroll-margin-top: 1rem;
+}
+
+.build-sub .n {
+  color: var(--accent, var(--lab-cyan));
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.build-cite {
+  margin-top: 1.5rem;
+  color: var(--lab-muted) !important;
+  font-size: 0.85rem;
+}
+
 /* ---------- Lab: host profiles ---------- */
 
 .host-screen {

@@ -20,6 +20,11 @@ const pages = [
     "text": "Build 6 100 word summary conclusion deliberation phenomenality narration reconsolidation free will Scarry Gell Hegel Montaigne Plato Dennett kolam coat chair rack"
   },
   {
+    "title": "Build 7: Individual builds",
+    "url": "build-7.html",
+    "text": "Build 7 individual builds Clinton Brenner deliberation Where does consciousness end? Scarry materialization of awareness boat coatmaker cotton wool weightlifting muscle memory habit aspirin bottle compassion bench armrest Westworld Gell kolam demon counterfactual"
+  },
+  {
     "title": "Team: Wanted, six hosts",
     "url": "teams.html",
     "text": "team crew members hosts wanted posters Katherine Coile Narration Owen Gregg Reconsolidation Krish Patel Reflexivity Clinton Brenner Deliberation Grady Pazona Phenomenality Carl Xie Phenomenality"
