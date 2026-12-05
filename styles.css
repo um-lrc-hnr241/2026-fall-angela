@@ -2284,6 +2284,19 @@ body.lab::after {
   font-size: 0.78rem;
 }
 
+.build-passage {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  border-left: 2px solid var(--accent, var(--lab-cyan));
+  background: rgb(255 255 255 / 3%);
+}
+
+.essay .build-passage p {
+  margin: 0;
+  color: var(--lab-muted);
+  font-style: italic;
+}
+
 .build-cite {
   margin-top: 1.5rem;
   color: var(--lab-muted) !important;

@@ -22,7 +22,7 @@ const pages = [
   {
     "title": "Build 7: Individual builds",
     "url": "build-7.html",
-    "text": "Build 7 individual builds Clinton Brenner deliberation Where does consciousness end? Scarry materialization of awareness boat coatmaker cotton wool weightlifting muscle memory habit aspirin bottle compassion bench armrest Westworld Gell kolam demon counterfactual"
+    "text": "Build 7 individual builds Katherine Coile narration telescope narrative self Montaigne Wittgenstein rope Owen Gregg reconsolidation continuity DMZ tree Keats costume Krish Patel chair coat cave Plato Halal Bros Dennett Grady Pazona phenomenality projection Korean DMZ tree phone lights Rubik cube mind-trap lime-container determinism Clinton Brenner deliberation Where does consciousness end? Scarry materialization of awareness boat coatmaker cotton wool weightlifting muscle memory habit aspirin bottle compassion bench armrest Westworld Gell kolam demon counterfactual"
   },
   {
     "title": "Team: Wanted, six hosts",
