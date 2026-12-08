@@ -2999,10 +2999,6 @@ body.lab::after {
   line-height: 1.45;
 }
 
-.readouts .fun-fact dd.pending {
-  color: var(--lab-muted);
-  font-style: italic;
-}
 
 /* ---------- Stops: read each person's build ---------- */
 .crew-entry .read-build {
