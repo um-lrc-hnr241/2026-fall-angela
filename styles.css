@@ -3080,3 +3080,41 @@ body.lab::after {
 @media (prefers-reduced-motion: reduce) {
   .choice-leave .mesa-train *, .choice-stay .mesa-train * { animation-duration: 0.01s !important; animation-delay: 0s !important; }
 }
+
+/* ---------- Lab: host journal ---------- */
+.journal {
+  margin-top: 1rem;
+}
+
+.journal-list {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: journal;
+}
+
+.journal-list li {
+  padding: 0.8rem 1rem;
+  border-left: 2px solid var(--accent);
+  background: rgb(255 255 255 / 3%);
+  counter-increment: journal;
+}
+
+.journal-list p {
+  margin: 0;
+}
+
+.journal-list .journal-q {
+  margin-bottom: 0.4rem;
+  color: var(--lab-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+.journal-list .journal-q::before {
+  content: counter(journal, decimal-leading-zero) " · ";
+  color: var(--accent);
+}
