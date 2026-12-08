@@ -15,6 +15,26 @@ const pages = [
     "text": "Build 2 essay host object Scarry projection reveries Ford Arnold Dolores pain Man in Black pruned tree wish perceived-pain-wished-gone chair ladder of diminishing inanimateness"
   },
   {
+    "title": "Build 1: Close readings of Scarry",
+    "url": "build-1.html",
+    "text": "Build 1 individual close reading Scarry passage telescope lever chair cannot care DMZ tree phone projection boat coatmaker where does consciousness end Katherine Owen Krish Clinton Grady"
+  },
+  {
+    "title": "Build 3: Analyzing a quality of consciousness",
+    "url": "build-3.html",
+    "text": "Build 3 quality of consciousness narration narrative self reconsolidation continuity costume phenomenality reciprocation deliberation coatmaker naming the missing feeling lights"
+  },
+  {
+    "title": "Build 4: Facing an objection",
+    "url": "build-4.html",
+    "text": "Build 4 objection reply values moral direction compassion stuffed animal Hegel master slave books physical habit weightlifting muscle memory"
+  },
+  {
+    "title": "Build 5: Scarry meets Gell",
+    "url": "build-5.html",
+    "text": "Build 5 Gell Art and Agency kolam mind-trap Rubik cube lime-container Montaigne passing Plato cave Dennett steer matter"
+  },
+  {
     "title": "Build 6: Summary & conclusion",
     "url": "conclusion.html",
     "text": "Build 6 100 word summary conclusion deliberation phenomenality narration reconsolidation free will Scarry Gell Hegel Montaigne Plato Dennett kolam coat chair rack"

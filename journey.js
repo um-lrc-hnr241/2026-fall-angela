@@ -182,6 +182,11 @@
       const sign = panel.querySelector("[data-sign]");
       const ready = panel.querySelector("[data-ready]");
       const fire = panel.querySelector("[data-fire]");
+      const stage = panel.querySelector("[data-stage]");
+      const duel = (state) => {
+        stage.classList.remove("duel-ready", "duel-win", "duel-lose");
+        if (state) stage.classList.add(`duel-${state}`);
+      };
       let timer;
       let drawAt = 0;
       let armed = false;
@@ -194,6 +199,7 @@
         fire.disabled = true;
         sign.classList.remove("is-draw");
         sign.textContent = "Steady…";
+        duel(null);
         if (msg) say(msg);
       };
 
@@ -202,6 +208,7 @@
         fire.disabled = false;
         armed = true;
         drawAt = 0;
+        duel("ready");
         sign.textContent = "Wait for it…";
         say("Hands steady. Don’t draw until the sign says so.");
         fire.focus();
@@ -209,7 +216,12 @@
           drawAt = performance.now();
           sign.textContent = "DRAW!";
           sign.classList.add("is-draw");
-        }, 1200 + Math.random() * 2200);
+          timer = window.setTimeout(() => {
+            if (!armed || !drawAt) return;
+            reset("Too slow. The objection got there first. Try again.");
+            duel("lose");
+          }, 1000);
+        },1200 + Math.random() * 2200);
       });
 
       fire.addEventListener("click", () => {
@@ -221,10 +233,12 @@
         const ms = Math.round(performance.now() - drawAt);
         if (ms > 1000) {
           reset(`Too slow (${ms} ms). The objection got there first. Try again.`);
+          duel("lose");
           return;
         }
         window.clearTimeout(timer);
         sign.textContent = `${ms} ms`;
+        duel("win");
         finish(`You drew in ${ms} milliseconds. The objection is answered.`);
       });
     },
