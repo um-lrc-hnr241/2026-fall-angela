@@ -262,7 +262,9 @@
     },
 
     choice(panel, finish) {
+      const stage = panel.querySelector("[data-stage]");
       panel.querySelectorAll("[data-choice]").forEach((b) => b.addEventListener("click", () => {
+        stage.classList.add(`choice-${b.dataset.choice}`);
         finish(b.dataset.choice === "leave"
           ? "She steps off. Whether that was her choice or one more script is the question our conclusion takes up."
           : "She stays, and the train pulls out on schedule. Was that a choice, or the script? Our conclusion asks the same.");

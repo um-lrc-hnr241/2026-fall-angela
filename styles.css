@@ -1299,13 +1299,21 @@ body.west::before {
   color: var(--rust-bright);
 }
 
-/* Stop 5: maze rings */
-.maze {
-  width: min(16rem, 70vw);
-  height: auto;
+/* Stop 5: maze rings on a worn disc */
+.maze-stage {
+  padding: 0;
+  background: linear-gradient(180deg, #3a1f3d 0%, #b0522b 44%, #f0a85a 80%, #4a2716 80%, #4a2716 100%);
 }
 
-.maze .ring {
+.maze-scene {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+  height: auto;
+  margin-inline: auto;
+}
+
+.maze-disc .ring {
   transform-box: view-box;
   transform-origin: 100px 100px;
   transition: transform 0.45s ease;
@@ -3018,4 +3026,57 @@ body.lab::after {
 
 .team-authors {
   font-size: 0.95rem;
+}
+
+/* ---------- Stop 6: Maeve and the train ---------- */
+.train-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  align-items: center;
+  padding: 0 0 1rem;
+}
+
+.mesa-train {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mesa-train .smoke6 circle {
+  animation: smoke 2.4s ease-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.mesa-train .smoke6 circle:nth-child(2) { animation-delay: 0.8s; }
+.mesa-train .smoke6 circle:nth-child(3) { animation-delay: 1.6s; }
+
+.choice-leave .mesa-train .maeve { animation: maeve-step-off 1s ease-in-out forwards; }
+.choice-leave .mesa-train .maeve-tag { animation: maeve-tag-off 1s ease-in-out forwards; }
+.choice-leave .mesa-train .train6 { animation: train-depart 3.4s ease-in 1.2s forwards; }
+
+.choice-stay .mesa-train .maeve { animation: maeve-board 0.8s ease-in forwards; }
+.choice-stay .mesa-train .maeve-tag { animation: maeve-board 0.8s ease-in forwards; }
+.choice-stay .mesa-train .train6 { animation: train-depart 3.4s ease-in 1s forwards; }
+
+@keyframes maeve-step-off {
+  40% { transform: translate(24px, -8px); }
+  100% { transform: translate(58px, -6px); }
+}
+
+@keyframes maeve-tag-off {
+  to { transform: translate(58px, -6px); }
+}
+
+@keyframes maeve-board {
+  to { opacity: 0; transform: translateX(-10px); }
+}
+
+@keyframes train-depart {
+  to { transform: translateX(-470px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .choice-leave .mesa-train *, .choice-stay .mesa-train * { animation-duration: 0.01s !important; animation-delay: 0s !important; }
 }
