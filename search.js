@@ -67,7 +67,7 @@ const pages = [
   {
     "title": "Clinton Brenner: host profile (Deliberation)",
     "url": "team/brenner.html",
-    "text": "Clinton Brenner Brenner Deliberation Counterfactual making Scarry Gell Where does consciousness end? The coatmaker deliberates Objection: habit, not thought? Scarry meets Gell Deliberation (team conclusion)"
+    "text": "Clinton Brenner Brenner Deliberation Comparing alternative designs counterfactual Scarry Gell Where does consciousness end? The coatmaker deliberates Objection: habit, not thought? Scarry meets Gell Deliberation (team conclusion)"
   },
   {
     "title": "Grady Pazona: host profile (Phenomenality)",
