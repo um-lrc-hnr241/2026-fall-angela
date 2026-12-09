@@ -3122,3 +3122,8 @@ body.lab::after {
 .journal-list p + p:not(.journal-q) {
   margin-top: 0.6rem;
 }
+
+.journal-list .journal-redacted {
+  color: var(--lab-muted);
+  font-style: italic;
+}
