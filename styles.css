@@ -3118,3 +3118,7 @@ body.lab::after {
   content: counter(journal, decimal-leading-zero) " · ";
   color: var(--accent);
 }
+
+.journal-list p + p:not(.journal-q) {
+  margin-top: 0.6rem;
+}
