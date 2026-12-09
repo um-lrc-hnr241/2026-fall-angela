@@ -3127,3 +3127,32 @@ body.lab::after {
   color: var(--lab-muted);
   font-style: italic;
 }
+
+/* ---------- Profiles: journal and build shortcuts ---------- */
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.profile-actions .is-disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.poster .reward {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+}
+
+.poster .reward a.journal-link {
+  position: relative;
+  z-index: 1;
+}
+
+.poster .reward a.journal-link::after {
+  content: none;
+}
