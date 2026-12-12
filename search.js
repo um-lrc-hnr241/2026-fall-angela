@@ -42,7 +42,7 @@ const pages = [
   {
     "title": "Build 7: Individual builds",
     "url": "build-7.html",
-    "text": "Build 7 individual builds Katherine Coile narration telescope narrative self Montaigne Wittgenstein rope Owen Gregg reconsolidation continuity DMZ tree Keats costume Krish Patel chair coat cave Plato Halal Bros Dennett Grady Pazona phenomenality projection Korean DMZ tree phone lights Rubik cube mind-trap lime-container determinism Clinton Brenner deliberation Where does consciousness end? Scarry materialization of awareness boat coatmaker cotton wool weightlifting muscle memory habit aspirin bottle compassion bench armrest Westworld Gell kolam demon counterfactual Carl Xie The Shape of a Wish perceived-pain-wished-gone registration torture chair rack sensing knowing Hegel recognition servant fear flu tea Logan William Dolores"
+    "text": "Build 7 individual builds Katherine Coile narration telescope narrative self Montaigne Wittgenstein rope perspectives writing and politics environmental economics Owen Gregg reconsolidation continuity DMZ tree Keats costume Krish Patel What We Carry memory chair coat cave Plato Gujarat farming seedling Hegel reincarnation Grady Pazona phenomenality projection Korean DMZ tree phone lights Rubik cube mind-trap lime-container determinism Clinton Brenner deliberation Where does consciousness end? Scarry materialization of awareness boat coatmaker cotton wool weightlifting muscle memory habit aspirin bottle compassion bench armrest Westworld Gell kolam demon counterfactual Carl Xie The Shape of a Wish perceived-pain-wished-gone registration torture chair rack sensing knowing Hegel recognition servant fear flu tea Logan William Dolores"
   },
   {
     "title": "Team: Wanted, six hosts",
