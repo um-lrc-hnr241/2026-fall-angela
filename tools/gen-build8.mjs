@@ -16,6 +16,8 @@ for (const h of HOSTS) {
   const m = src.slice(src.indexOf(`id="${h[0]}"`)).match(/<span class="chip">([^<]+)<\/span>/);
   if (m) h[2] = m[1];
 }
+// Shown on every channel that has no Build 8 yet.
+const FALLBACK = "https://docs.google.com/document/d/1XN6ZzoMijqCfdtMU6UYrFuj1B2_fJMO8TWdH7FQyxkY/edit?usp=sharing";
 const esc = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const head = src.slice(0, src.indexOf('<main id="main">'))
   .replace(/<title>[^<]*<\/title>/, "<title>Build 8 · Individual builds · Team Angela</title>")
@@ -35,7 +37,7 @@ const sections = HOSTS.map(([key, name, chip, accent, n]) => {
             <span class="build-state${b ? " is-live" : ""}"><span class="status-dot" aria-hidden="true"></span>${b ? "Draft on file" : "Awaiting upload"}</span>
           </div>`;
   if (!b) return `${top}
-          <p class="pending-note">No Build 8 on file yet. This channel will open when ${first}’s build is uploaded.</p>
+          <p class="pending-note">${first}’s Build 8 is not on file here yet, possibly because of a display bug on this site. In the meantime, please use <a href="${FALLBACK}" target="_blank" rel="noopener">the team’s Build 8 document</a> to read it.</p>
         </section>`;
   const subs = b.sections.length > 1 || (b.sections[0].title && b.sections[0].title !== b.title);
   const body = b.sections.map((s, i) => {

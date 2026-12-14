@@ -3156,3 +3156,8 @@ body.lab::after {
 .poster .reward a.journal-link::after {
   content: none;
 }
+
+.pending-note a {
+  color: var(--accent);
+  text-decoration: underline;
+}
