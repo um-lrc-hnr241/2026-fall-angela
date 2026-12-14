@@ -45,6 +45,11 @@ const pages = [
     "text": "Build 7 individual builds Katherine Coile narration telescope narrative self Montaigne Wittgenstein rope perspectives writing and politics environmental economics Owen Gregg reconsolidation continuity DMZ tree Keats Tarzan fall photographs dad independence Blood Meridian selection Krish Patel What We Carry memory chair coat cave Plato Gujarat farming seedling Hegel reincarnation Grady Pazona phenomenality projection Korean DMZ tree phone lights Rubik cube mind-trap lime-container determinism Clinton Brenner deliberation Where does consciousness end? Scarry materialization of awareness boat coatmaker cotton wool weightlifting muscle memory habit aspirin bottle compassion bench armrest Westworld Gell kolam demon counterfactual Carl Xie The Shape of a Wish perceived-pain-wished-gone registration torture chair rack sensing knowing Hegel recognition servant fear flu tea Logan William Dolores"
   },
   {
+    "title": "Build 8: individual builds",
+    "url": "build-8.html",
+    "text": "Build 8 individual builds conclusion Clinton Brenner deliberation Dennett multiple drafts neural plasticity Nitsche habit verdict coatmaker kolam reductionist"
+  },
+  {
     "title": "Team: Wanted, six hosts",
     "url": "teams.html",
     "text": "team crew members hosts wanted posters Katherine Coile Narration Owen Gregg Reconsolidation Krish Patel Reflexivity Clinton Brenner Deliberation Grady Pazona Phenomenality Carl Xie Phenomenality"

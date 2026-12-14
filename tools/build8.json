@@ -1,0 +1,23 @@
+{
+  "_note": "Build 8 content. Each host is null until their Build 8 is uploaded. Regenerate build-8.html with: node tools/gen-build8.mjs",
+  "coile": null,
+  "gregg": null,
+  "patel": null,
+  "brenner": {
+    "title": "Conclusion",
+    "sections": [
+      {
+        "title": "Conclusion",
+        "paras": [
+          "Taken together, the six cognitive principles we will examine paint an unflattering picture of consciousness. The brain works through massive parallel processing while awareness moves one thought at a time; awareness arrives at a conclusion only after the brain has acted; and our sense of a continuous self, our habits, our empathy, and even our memories are shaped by neural processes we never notice. With these findings are, consciousness looks less like the author of our choices than an interpreter of decisions already made, which would turn free will into an after-the-fact story and personal identity into a construed narrative.",
+          "Daniel Dennett’s “multiple-drafts” model pushes this conclusion furthest: competing versions of experience form in parallel across the brain, with no central self that weighs them and decides. Neural plasticity seems to confirm the picture. “Thanks to neural plasticity,” Jack Nitsche observes, “your brain helps you get good at whatever you spend your time doing.” Applied to Scarry’s coatmaker, the principle gives my earlier habit objection a neural basis: after enough coats, her hands may sew well without her thinking at all, and her “skilled attention to threads, materials, seams, linings” (307) would belong to rewired neurons rather than to a “conserved deliberation.” Still, these automatic skills may also suggest why this conclusion moves too fast. Plasticity automates the judgements rather than erasing them: as the weight room showed, the old checklist comes back when form breaks down. What plasticity cannot explain is where the checklist came from. Each cue was a verdict before it was a habit, just as the coatmaker’s first coat is where she decided that x seam and y lining were right. If every repetition reproduces a verdict consciousness once reached, the rewired brain is shaped by consciousness as much as the other way around.",
+          "Whether or not a central self does the weighing, something in the process compares drafts against a future that does not exist yet: the coatmaker’s cold person that has not yet occured, or the kolam-maker’s demon that has not come. Even the rejected alternatives matter. A cotton lining the coatmaker considers and sets aside never touches anyone, so it does not cause the coat in any physical sense, yet as one step in her chain of comparisons it narrows the path toward the coat that does exist. An account of neurons and muscles can explain how her hands move, but not why the coat took this form.",
+          "These claims remain tentative. A committed reductionist could reply that the imagined cold is itself just a present brain state, and that reply is difficult to dismiss. But if the brain state matters because of what it is about (a future body, a set of discarded options), then something in the chain is not fully explained by what came before it. That may be where consciousness does its work: holding what does not yet exist long enough to weigh it, and then, through repetition, leaving the result in the brain itself."
+        ]
+      }
+    ],
+    "cite": "Scarry, <em>The Body in Pain</em>; Dennett, “multiple drafts”; Nitsche on neural plasticity"
+  },
+  "pazona": null,
+  "xie": null
+}
