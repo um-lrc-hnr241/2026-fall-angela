@@ -47,7 +47,7 @@ const pages = [
   {
     "title": "Build 8: individual builds",
     "url": "build-8.html",
-    "text": "Build 8 individual builds conclusion Clinton Brenner deliberation Dennett multiple drafts neural plasticity Nitsche habit verdict coatmaker kolam reductionist"
+    "text": "Build 8 individual builds conclusion Clinton Brenner deliberation Dennett multiple drafts neural plasticity Nitsche Libet habit verdict coatmaker kolam reductionist"
   },
   {
     "title": "Team: Wanted, six hosts",
