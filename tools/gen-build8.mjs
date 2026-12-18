@@ -40,8 +40,13 @@ const sections = HOSTS.map(([key, name, chip, accent, n]) => {
           <p class="pending-note">${first}’s Build 8 is not on file here yet, possibly because of a display bug on this site. In the meantime, please use <a href="${FALLBACK}" target="_blank" rel="noopener">the team’s Build 8 document</a> to read it.</p>
         </section>`;
   const subs = b.sections.length > 1 || (b.sections[0].title && b.sections[0].title !== b.title);
-  const body = b.sections.map((s, i) => {
-    const h = subs ? `\n          <h3 class="build-sub" id="${key}-${i + 1}"><span class="n">0${i + 1}</span>${esc(s.title)}</h3>` : "";
+  // An untitled opening section gets no heading; titled ones are numbered in order.
+  // `passage` (optional) is the Scarry passage quoted at the top.
+  let num = 0;
+  const passage = b.passage ? `\n          <blockquote class="build-passage"><p>Passage: ${esc(b.passage)}</p></blockquote>` : "";
+  const body = passage + b.sections.map((s, i) => {
+    const n2 = subs && s.title ? ++num : 0;
+    const h = n2 ? `\n          <h3 class="build-sub" id="${key}-${n2}"><span class="n">0${n2}</span>${esc(s.title)}</h3>` : "";
     const ps = s.paras.map((p, j) => `          <p${i === 0 && j === 0 ? ' class="lede"' : ""}>${p.startsWith("<") ? p : esc(p).replace(/&lt;(\/?em)&gt;/g, "<$1>")}</p>`).join("\n");
     return h + "\n" + ps;
   }).join("\n");
