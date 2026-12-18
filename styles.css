@@ -3161,3 +3161,22 @@ body.lab::after {
   color: var(--accent);
   text-decoration: underline;
 }
+
+/* ---------- Profiles: each host's illustration of their quality ---------- */
+.consciousness-image {
+  margin: 0;
+}
+
+.consciousness-image a {
+  display: block;
+}
+
+.consciousness-image img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 44rem;
+  margin: 0 auto;
+  border: 1px solid var(--lab-line);
+}
