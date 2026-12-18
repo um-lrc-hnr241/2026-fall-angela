@@ -20,10 +20,10 @@ for (const h of HOSTS) {
 const FALLBACK = "https://docs.google.com/document/d/1XN6ZzoMijqCfdtMU6UYrFuj1B2_fJMO8TWdH7FQyxkY/edit?usp=sharing";
 const esc = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const head = src.slice(0, src.indexOf('<main id="main">'))
-  .replace(/<title>[^<]*<\/title>/, "<title>Build 8 · Individual builds · Team Angela</title>")
+  .replace(/<title>[^<]*<\/title>/, "<title>Build 8 · Conclusion · Team Angela</title>")
   .replace('<a href="build-7.html" aria-current="page">', '<a href="build-7.html">')
   .replace('<a href="build-8.html">', '<a href="build-8.html" aria-current="page">')
-  .replace(/<meta name="description" content="[^"]*"/, '<meta name="description" content="Team Angela’s Build 8: each host’s individual build."');
+  .replace(/<meta name="description" content="[^"]*"/, '<meta name="description" content="Team Angela’s Build 8: each host’s full essay and conclusion."');
 const foot = src.slice(src.indexOf("  </main>"));
 const live = HOSTS.filter(h => data[h[0]]).length;
 const sections = HOSTS.map(([key, name, chip, accent, n]) => {
@@ -43,24 +43,37 @@ const sections = HOSTS.map(([key, name, chip, accent, n]) => {
   // An untitled opening section gets no heading; titled ones are numbered in order.
   // `passage` (optional) is the Scarry passage quoted at the top.
   let num = 0;
+  // If only a conclusion is on file, put it after that host's full Build 7 essay,
+  // so every Build 8 is the whole essay ending in a "Conclusion" section.
+  const only = b.sections.length === 1 && /^(conclusion)?$/i.test(b.sections[0].title || "") && !b.passage;
+  let essay = "", title = b.title;
+  if (only) {
+    const a7 = src.indexOf(`id="${key}"`);
+    const s7 = src.slice(a7, src.indexOf("</section>", a7));
+    title = s7.match(/<h3 class="build-title">([\s\S]*?)<\/h3>/)[1].replace("Build 7", "Build 8");
+    essay = "\n\n          " + s7.slice(s7.indexOf('<h3 class="build-sub"'), s7.indexOf('<p class="build-cite">')).trim() + "\n";
+    num = (essay.match(/class="build-sub"/g) || []).length;
+    b.sections[0].title = "Conclusion";
+  }
+  const isConclusion = t => /^conclusion\.?$/i.test(t.trim());
   const passage = b.passage ? `\n          <blockquote class="build-passage"><p>Passage: ${esc(b.passage)}</p></blockquote>` : "";
   const body = passage + b.sections.map((s, i) => {
-    const n2 = subs && s.title ? ++num : 0;
-    const h = n2 ? `\n          <h3 class="build-sub" id="${key}-${n2}"><span class="n">0${n2}</span>${esc(s.title)}</h3>` : "";
-    const ps = s.paras.map((p, j) => `          <p${i === 0 && j === 0 ? ' class="lede"' : ""}>${p.startsWith("<") ? p : esc(p).replace(/&lt;(\/?em)&gt;/g, "<$1>")}</p>`).join("\n");
+    const n2 = (subs || only) && s.title ? ++num : 0;
+    const h = n2 ? `\n          <h3 class="build-sub" id="${key}-${isConclusion(s.title) ? "conclusion" : n2}"><span class="n">0${n2}</span>${esc(s.title)}</h3>` : "";
+    const ps = s.paras.map((p, j) => `          <p${!only && i === 0 && j === 0 ? ' class="lede"' : ""}>${p.startsWith("<") ? p : esc(p).replace(/&lt;(\/?em)&gt;/g, "<$1>")}</p>`).join("\n");
     return h + "\n" + ps;
   }).join("\n");
   const cite = b.cite ? `\n          <p class="build-cite">Works cited in this build: ${b.cite}. Full entries on the <a href="sources.html">sources</a> page.</p>` : "";
   return `${top}
-          <h3 class="build-title">${esc(b.title)}</h3>${body}${cite}
+          <h3 class="build-title">${only ? title : esc(title)}</h3>${essay}${body}${cite}
         </section>`;
 }).join("\n\n");
 const main = `<main id="main">
     <div class="file-head">
       <div class="page-head">
-        <p class="eyebrow">File B-08 · Individual builds · Six channels</p>
-        <h1>Build 8: one build per host</h1>
-        <p>Each host’s Build 8, on its own channel. Pick a host to read their build.</p>
+        <p class="eyebrow">File B-08 · Conclusion · Six channels</p>
+        <h1>Build 8: Conclusion</h1>
+        <p>Each host’s full revised essay, ending in their conclusion. Pick a host to read theirs.</p>
       </div>
       <a class="btn btn-ghost" href="builds.html">← Back to the line</a>
     </div>
@@ -86,3 +99,13 @@ ${sections}
 `;
 fs.writeFileSync("build-8.html", head + main + foot);
 console.log(`build-8.html written: ${live} of 6 uploaded`);
+
+// Each uploaded host's profile gets a button straight to their conclusion.
+for (const [key, name] of HOSTS) {
+  if (!data[key] || !fs.readFileSync("build-8.html", "utf8").includes(`id="${key}-conclusion"`)) continue;
+  const f = `team/${key}.html`;
+  const s = fs.readFileSync(f, "utf8");
+  if (s.includes(`build-8.html#${key}-conclusion`)) continue;
+  const link = s.match(new RegExp(`(\\r?\\n\\s*)<a class="btn btn-ghost" href="../build-7.html#${key}">[^<]*</a>`));
+  if (link) fs.writeFileSync(f, s.replace(link[0], () => `${link[0]}${link[1]}<a class="btn btn-ghost" href="../build-8.html#${key}-conclusion">Read ${name.split(" ")[0]}’s Build 8 conclusion →</a>`));
+}
