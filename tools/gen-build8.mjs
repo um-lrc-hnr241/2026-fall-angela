@@ -25,6 +25,13 @@ const head = src.slice(0, src.indexOf('<main id="main">'))
   .replace('<a href="build-8.html">', '<a href="build-8.html" aria-current="page">')
   .replace(/<meta name="description" content="[^"]*"/, '<meta name="description" content="Team Angela’s Build 8: each host’s full essay and conclusion."');
 const foot = src.slice(src.indexOf("  </main>"));
+// Only promise a full entry for works that really are on the sources page.
+const sourcesPage = fs.readFileSync("sources.html", "utf8");
+const citeNote = cite => {
+  const link = '<a href="sources.html">sources</a> page';
+  const missing = cite.split(";").map(c => c.trim().match(/^[^\s,]+/)[0]).filter(n => !sourcesPage.includes(n));
+  return missing.length ? `Full entries are on the ${link}, except ${missing.join(", ")} (not listed there yet).` : `Full entries on the ${link}.`;
+};
 const live = HOSTS.filter(h => data[h[0]]).length;
 const sections = HOSTS.map(([key, name, chip, accent, n]) => {
   const first = name.split(" ")[0];
@@ -63,7 +70,7 @@ const sections = HOSTS.map(([key, name, chip, accent, n]) => {
     const ps = s.paras.map((p, j) => `          <p${!only && i === 0 && j === 0 ? ' class="lede"' : ""}>${p.startsWith("<") ? p : esc(p).replace(/&lt;(\/?em)&gt;/g, "<$1>")}</p>`).join("\n");
     return h + "\n" + ps;
   }).join("\n");
-  const cite = b.cite ? `\n          <p class="build-cite">Works cited in this build: ${b.cite}. Full entries on the <a href="sources.html">sources</a> page.</p>` : "";
+  const cite = b.cite ? `\n          <p class="build-cite">Works cited in this build: ${b.cite}. ${citeNote(b.cite)}</p>` : "";
   return `${top}
           <h3 class="build-title">${only ? title : esc(title)}</h3>${essay}${body}${cite}
         </section>`;
