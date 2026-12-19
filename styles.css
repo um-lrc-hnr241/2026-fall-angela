@@ -3180,3 +3180,7 @@ body.lab::after {
   margin: 0 auto;
   border: 1px solid var(--lab-line);
 }
+
+/* Build 8: small in-page link to each host's conclusion */
+.build-jump { margin: 0 0 1.25rem; }
+.btn-jump { padding: 0.5rem 1rem; font-size: 0.9rem; }

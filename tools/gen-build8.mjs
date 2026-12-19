@@ -71,8 +71,9 @@ const sections = HOSTS.map(([key, name, chip, accent, n]) => {
     return h + "\n" + ps;
   }).join("\n");
   const cite = b.cite ? `\n          <p class="build-cite">Works cited in this build: ${b.cite}. ${citeNote(b.cite)}</p>` : "";
+  const jump = b.sections.some(s => isConclusion(s.title || "")) ? `\n          <p class="build-jump"><a class="btn btn-ghost btn-jump" href="#${key}-conclusion" aria-label="Jump to ${first}’s conclusion">Jump to conclusion ↓</a></p>` : "";
   return `${top}
-          <h3 class="build-title">${only ? title : esc(title)}</h3>${essay}${body}${cite}
+          <h3 class="build-title">${only ? title : esc(title)}</h3>${jump}${essay}${body}${cite}
         </section>`;
 }).join("\n\n");
 const main = `<main id="main">
