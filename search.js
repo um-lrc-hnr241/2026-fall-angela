@@ -47,7 +47,7 @@ const pages = [
   {
     "title": "Build 8: conclusion",
     "url": "build-8.html",
-    "text": "Build 8 individual builds conclusion Katherine Coile narration telescope narrative self Montaigne Wittgenstein rope Hegel reinterpret Grady Pazona phenomenality pumpness lensness phone lights Rubik’s cube Gell Chomsky Wegner Baars Specter Clinton Brenner deliberation Dennett multiple drafts neural plasticity Nitsche Libet habit verdict coatmaker kolam reductionist Carl Xie shape of a wish perceived-pain-wished-gone torturer tea flu Hegel recognition Iacoboni mirroring empathy Owen Gregg reconsolidation tree orchestra pit dad Blood Meridian McCarthy selection"
+    "text": "Build 8 individual builds conclusion Katherine Coile narration telescope narrative self Montaigne Wittgenstein rope Hegel reinterpret Grady Pazona phenomenality pumpness lensness phone lights Rubik’s cube Gell Chomsky Wegner Baars Specter Clinton Brenner deliberation Dennett multiple drafts neural plasticity Nitsche Libet habit verdict coatmaker kolam reductionist Carl Xie shape of a wish perceived-pain-wished-gone torturer tea flu Hegel recognition Iacoboni mirroring empathy Owen Gregg reconsolidation tree orchestra pit dad Blood Meridian McCarthy selection Halligan Oakley Krish Patel what we carry chair cannot care Gujarat farming village seedling Plato cave reincarnation felt worth study habits"
   },
   {
     "title": "Team: Wanted, six hosts",
